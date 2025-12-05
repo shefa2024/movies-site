@@ -1,0 +1,42 @@
+/* Responsive Design Styles */
+@media screen and (max-width: 768px) {
+  header {
+    padding: 1rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  #movie-list {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-card {
+    padding: 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  header h1 {
+    font-size: 1.2rem;
+  }
+
+  main {
+    padding: 0 0.5rem;
+  }
+
+  .movie-card h3 {
+    font-size: 1rem;
+  }
+}
